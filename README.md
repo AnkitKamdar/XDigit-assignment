@@ -38,5 +38,5 @@ To enable AI writing assistance, add your OpenAI API key:
 1. Copy `.env.example` to `.env.local`
 2. Add your API key:
 ```
-OPENAI_API_KEY=your_api_key_here
+VITE_OPENAI_API_KEY=your_api_key_here
 ```
