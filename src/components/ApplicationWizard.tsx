@@ -36,7 +36,7 @@ const ApplicationWizard: React.FC = () => {
   const [submitError, setSubmitError] = useState<string | null>(null);
 
   React.useEffect(() => {
-    const apiKey = import.meta.env.OPENAI_API_KEY;
+    const apiKey = import.meta.env.VITE_OPENAI_API_KEY;
     if (apiKey) {
       initializeOpenAI(apiKey);
     }
